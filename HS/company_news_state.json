@@ -13,7 +13,9 @@
     "https://prtimes.jp/main/html/rd/p/000000203.000040203.html",
     "https://zaikei.co.jp/releases/3280380/",
     "https://prtimes.jp/main/html/rd/p/000000207.000040203.html",
-    "https://www.techno-edge.net/release/prtimes2/20261001/24795.html"
+    "https://www.techno-edge.net/release/prtimes2/20261001/24795.html",
+    "https://zaikei.co.jp/releases/3503403/",
+    "https://zaikei.co.jp/releases/3308169/"
   ],
   "リージョナルフィッシュ": [
     "https://voix.jp/edu/news/65792/",
@@ -30,7 +32,11 @@
   ],
   "マネーフォワード": [
     "https://webtan.impress.co.jp/r/prtimes/items/000001508.000008962",
-    "https://webtan.impress.co.jp/r/prtimes/items/000001446.000008962"
+    "https://webtan.impress.co.jp/r/prtimes/items/000001446.000008962",
+    "https://cloud.watch.impress.co.jp/docs/news/2156804.html",
+    "https://prtimes.jp/main/html/rd/p/000001625.000008962.html",
+    "https://prtimes.jp/main/html/rd/p/000001621.000008962.html",
+    "https://prtimes.jp/main/html/rd/p/000001661.000008962.html"
   ],
   "カブアンドピース": [
     "https://voix.jp/money/insurance/18984/",
@@ -39,7 +45,10 @@
     "https://voix.jp/money/?p=32664",
     "https://voix.jp/money/stock-trading/21352/",
     "https://voix.jp/credit-cards/kabu-and-kabu-activity-launch/",
-    "https://voix.jp/?p=59715"
+    "https://voix.jp/?p=59715",
+    "https://prtimes.jp/main/html/rd/p/000000026.000152287.html",
+    "https://prtimes.jp/main/html/rd/p/000000025.000152287.html",
+    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y150.pdf"
   ],
   "Unito": [
     "https://prtimes.jp/main/html/rd/p/000000210.000033908.html",
@@ -47,11 +56,14 @@
     "https://prtimes.jp/main/html/rd/p/000000203.000033908.html",
     "https://prtimes.jp/main/html/rd/p/000000193.000033908.html",
     "https://internet.watch.impress.co.jp/docs/news/1407865.html",
-    "https://voix.jp/money/?p=27344"
+    "https://voix.jp/money/?p=27344",
+    "https://prtimes.jp/main/html/rd/p/000000211.000033908.html",
+    "https://prtimes.jp/main/html/rd/p/000000198.000033908.html"
   ],
   "カケハシ": [
     "https://www.oricon.co.jp/pressrelease/2970691/",
-    "https://voix.jp/biz/news/169434/"
+    "https://voix.jp/biz/news/169434/",
+    "https://prtimes.jp/main/html/rd/p/000000137.000033983.html"
   ],
   "Terra Charge": [
     "https://www.nikkan.co.jp/releases/view/222201",
@@ -61,7 +73,11 @@
     "https://www.nikkan.co.jp/releases/view/222247",
     "https://response.jp/release/prtimes/20260817/304521.html",
     "https://www.nikkan.co.jp/releases/view/180500",
-    "https://www.nikkan.co.jp/releases/view/169647"
+    "https://www.nikkan.co.jp/releases/view/169647",
+    "https://response.jp/release/prtimes/20261029/321585.html",
+    "https://response.jp/release/prtimes/20261028/321079.html",
+    "https://response.jp/release/prtimes/20261006/312751.html",
+    "https://response.jp/release/prtimes/20261001/311276.html"
   ],
   "Terra Drone": [
     "https://webtan.impress.co.jp/r/prtimes/items/000000347.000020194",
@@ -73,7 +89,8 @@
     "https://agri.mynavi.jp/prtimes/2025_11_07_405911/",
     "https://prtimes.jp/main/html/rd/p/000000431.000020194.html",
     "https://prtimes.jp/main/html/rd/p/000000433.000020194.html",
-    "https://prtimes.jp/main/html/rd/p/000000438.000020194.html"
+    "https://prtimes.jp/main/html/rd/p/000000438.000020194.html",
+    "https://www.logi-today.com/1021538"
   ],
   "Terra Motors": [
     "https://autoc-one.jp/news/5019952/",
@@ -88,14 +105,20 @@
     "https://ispace-inc.com/news/",
     "https://ispace-inc.com/news-en/?p=8776",
     "https://www.logi-today.com/1021056",
-    "https://asianews.network/japanese-startup-subsidiary-to-compete-to-be-prime-contractor-for-nasas-lunar-missions-in-1st-for-japan/"
+    "https://asianews.network/japanese-startup-subsidiary-to-compete-to-be-prime-contractor-for-nasas-lunar-missions-in-1st-for-japan/",
+    "https://newspaceeconomy.ca/2026/11/12/ispace-nammo-lunar-lander-propulsion-procurement/?amp=1",
+    "https://newspaceeconomy.ca/2026/11/13/ispace-ultra-preliminary-design-review-2028/?amp=1"
   ],
   "Genda": [
     "https://zaikei.co.jp/releases/2845734/",
     "https://zaikei.co.jp/releases/2506831/",
     "https://zaikei.co.jp/releases/2598635/",
     "https://zaikei.co.jp/releases/2883116/",
-    "https://zaikei.co.jp/releases/2858375/"
+    "https://zaikei.co.jp/releases/2858375/",
+    "https://newscast.jp/smart/news/3398509",
+    "https://prtimes.jp/main/html/rd/p/000001168.000034930.html",
+    "https://www.inside-games.jp/release/prtimes/20261002/310704.html",
+    "https://genda.jp/2026/07/31/genda-opens-gigo-store-in-guam-making-the-gigo-brands-first-entry-into-the-u-s/"
   ],
   "ミダスキャピタル": [
     "https://voix.jp/money/?p=25653",
@@ -114,6 +137,7 @@
     "https://gojo.co/?p=35085",
     "https://gojo.co/hrishipara-daily-diaries-diarist-rasiya",
     "https://voix.jp/?p=134667",
-    "https://webtan.impress.co.jp/r/prtimes/items/000000085.000114014"
+    "https://webtan.impress.co.jp/r/prtimes/items/000000085.000114014",
+    "https://gojo.co/gojo-further-expands-its-business-in-cambodia-with-investment-in-chamroeun"
   ]
 }
