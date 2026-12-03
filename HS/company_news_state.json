@@ -3,14 +3,15 @@
     "https://netshop.impress.co.jp/r/prtimes/items/000000038.000043510",
     "https://netshop.impress.co.jp/r/prtimes/items/000000034.000043510",
     "https://netshop.impress.co.jp/r/prtimes/items/000000035.000043510",
-    "https://monoist.itmedia.co.jp/mn/articles/2512/03/news059.html"
+    "https://monoist.itmedia.co.jp/mn/articles/2512/03/news059.html",
+    "https://response.jp/article/2026/03/08/408365.html"
   ],
   "ビットキー": [
     "https://www.techno-edge.net/release/prtimes2/20261001/24795.html",
     "https://zaikei.co.jp/releases/3280380/",
     "https://prtimes.jp/main/html/rd/p/000000203.000040203.html",
-    "https://zaikei.co.jp/releases/3277653/",
-    "https://prtimes.jp/main/html/rd/p/000000207.000040203.html"
+    "https://zaikei.co.jp/releases/3473515/",
+    "https://zaikei.co.jp/releases/2868759/"
   ],
   "リージョナルフィッシュ": [
     "https://voix.jp/edu/news/65792/",
@@ -30,33 +31,41 @@
     "https://prtimes.jp/main/html/rd/p/000001662.000008962.html",
     "https://prtimes.jp/main/html/rd/p/000001655.000008962.html",
     "https://prtimes.jp/main/html/rd/p/000001621.000008962.html",
-    "https://cloud.watch.impress.co.jp/docs/news/2156804.html"
+    "https://webtan.impress.co.jp/r/prtimes/items/000001508.000008962",
+    "https://minkabu.jp/news/4255553"
   ],
   "カブアンドピース": [
-    "https://www.bcnretail.com/market/detail/20250320_501751.html",
-    "https://biz-journal.jp/tag/%e3%82%ab%e3%83%96%ef%bc%86%e3%83%94%e3%83%bc%e3%82%b9"
+    "https://voix.jp/money/stock-trading/32664/",
+    "https://voix.jp/life/?p=80784",
+    "https://voix.jp/money/?p=18984",
+    "https://voix.jp/credit-cards/kabu-and-kabu-activity-launch/",
+    "https://voix.jp/money/stock-trading/21352/"
   ],
   "Unito": [
     "https://prtimes.jp/main/html/rd/p/000000212.000033908.html",
     "https://prtimes.jp/main/html/rd/p/000000205.000033908.html",
-    "https://prtimes.jp/main/html/rd/p/000000208.000033908.html"
+    "https://prtimes.jp/main/html/rd/p/000000208.000033908.html",
+    "https://prtimes.jp/main/html/rd/p/000000203.000033908.html",
+    "https://www.travelvoice.jp/20250610-157844"
   ],
   "カケハシ": [
-    "https://prtimes.jp/main/html/rd/p/000000135.000033983.html"
+    "https://prtimes.jp/main/html/rd/p/000000135.000033983.html",
+    "https://www.oricon.co.jp/pressrelease/2970691/",
+    "https://voix.jp/biz/news/169434/"
   ],
   "Terra Charge": [
     "https://response.jp/release/prtimes/20261006/312751.html",
     "https://response.jp/release/prtimes/20260827/306683.html",
     "https://www.zaikei.co.jp/releases/3559792/",
     "https://www.zaikei.co.jp/releases/3518647/",
-    "https://www.zaikei.co.jp/releases/3545661/"
+    "https://dime.jp/company_news/detail/?pr=2784400"
   ],
   "Terra Drone": [
-    "https://www.logi-today.com/1021538",
     "https://prtimes.jp/main/html/rd/p/000000431.000020194.html",
     "https://prtimes.jp/main/html/rd/p/000000438.000020194.html",
     "https://prtimes.jp/main/html/rd/p/000000432.000020194.html",
-    "https://prtimes.jp/main/html/rd/p/000000437.000020194.html"
+    "https://www2.jpx.co.jp/disc/278A0/140120260716595259.pdf",
+    "https://agri.mynavi.jp/prtimes/2025_10_16_391921/"
   ],
   "Terra Motors": [
     "https://response.jp/release/prtimes/20260916/309118.html",
@@ -76,16 +85,19 @@
     "https://prtimes.jp/main/html/rd/p/000000222.000048400.html",
     "https://zaikei.co.jp/releases/3518247/",
     "https://scouter.monex.co.jp/news/detail/9166_20260911_act_20260911_153033_8",
-    "https://voix.jp/biz/?p=179390"
+    "https://zaikei.co.jp/releases/3159121/"
   ],
   "ミダスキャピタル": [
     "https://animeanime.jp/release/prtimes/20260203/268848.html",
     "https://webtan.impress.co.jp/r/prtimes/items/000000009.000130018",
     "https://webtan.impress.co.jp/r/prtimes/items/000000016.000130018",
-    "https://ascii.jp/elem/000/004/371/4371286/"
+    "https://webtan.impress.co.jp/r/prtimes/items/000000047.000058337",
+    "https://webtan.impress.co.jp/r/prtimes/items/000000007.000130018"
   ],
   "五常アンドカンパニー": [
     "https://gojo.co/category/en-press-releases-2026",
-    "https://gojo.co/?p=35853"
+    "https://gojo.co/?p=35853",
+    "https://voix.jp/credit-cards/fivot-funding-gojo-company/",
+    "https://thebridge.jp/2024/10/gojo-and-company-series-f-round-funding"
   ]
 }
