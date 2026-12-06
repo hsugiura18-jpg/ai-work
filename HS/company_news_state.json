@@ -20,7 +20,8 @@
     "https://zaikei.co.jp/releases/3277653/",
     "https://pc.watch.impress.co.jp/docs/release/atpress/1546750.html",
     "https://k-tai.watch.impress.co.jp/docs/news/1375879.html",
-    "https://www.watch.impress.co.jp/docs/news/1319540.html"
+    "https://www.watch.impress.co.jp/docs/news/1319540.html",
+    "https://zaikei.co.jp/releases/2868759/"
   ],
   "リージョナルフィッシュ": [
     "https://agri.mynavi.jp/prtimes/2026_03_04_468106/",
@@ -45,7 +46,8 @@
     "https://prtimes.jp/main/html/rd/p/000000101.000097866.html",
     "https://prtimes.jp/main/html/rd/p/000000095.000097866.html",
     "https://webtan.impress.co.jp/r/prtimes/items/000000597.000002984",
-    "https://webtan.impress.co.jp/r/prtimes/items/000000008.000147886"
+    "https://webtan.impress.co.jp/r/prtimes/items/000000008.000147886",
+    "https://sogyotecho.jp/news/20260430toggle/"
   ],
   "マネーフォワード": [
     "https://voix.jp/biz/?p=180569",
@@ -57,7 +59,10 @@
     "https://pc.watch.impress.co.jp/docs/release/newscast/1481714.html",
     "https://webtan.impress.co.jp/r/prtimes/items/000001446.000008962",
     "https://pc.watch.impress.co.jp/docs/release/newscast/1483623.html",
-    "https://pc.watch.impress.co.jp/docs/release/newscast/1480153.html"
+    "https://pc.watch.impress.co.jp/docs/release/newscast/1480153.html",
+    "https://cloud.watch.impress.co.jp/docs/news/2156804.html",
+    "https://biz.moneyforward.com/support/health-management/news/new-feature/20261015.html",
+    "https://biz.moneyforward.com/support/plan/news/20260924.html"
   ],
   "カブアンドピース": [
     "https://voix.jp/life/?p=80784",
@@ -86,7 +91,8 @@
     "https://prtimes.jp/main/html/rd/p/000000208.000033908.html",
     "https://prtimes.jp/main/html/rd/p/000000206.000033908.html",
     "https://resemom.jp/release/prtimes/20260601/186757.html",
-    "https://zaikei.co.jp/releases/2338335/"
+    "https://zaikei.co.jp/releases/2338335/",
+    "https://prtimes.jp/main/html/rd/p/000000212.000033908.html"
   ],
   "カケハシ": [
     "https://www.oricon.co.jp/pressrelease/2970691/",
@@ -110,7 +116,12 @@
     "https://www.nikkan.co.jp/releases/view/180500",
     "https://www.nikkan.co.jp/releases/view/184603",
     "https://www.nikkan.co.jp/releases/view/222247",
-    "https://www.nikkan.co.jp/releases/view/180686"
+    "https://www.nikkan.co.jp/releases/view/180686",
+    "https://www.nikkan.co.jp/releases/view/169647",
+    "https://coki.jp/?p=67659",
+    "https://autoc-one.jp/news/5043610/",
+    "https://www.nikkan.co.jp/releases/view/171571",
+    "https://www.nikkan.co.jp/releases/view/181311"
   ],
   "Terra Drone": [
     "https://prtimes.jp/main/html/rd/p/000000431.000020194.html",
@@ -126,7 +137,12 @@
     "https://agri.mynavi.jp/prtimes/2023_09_21_240346/",
     "https://dime.jp/company_news/detail/?pr=2785792",
     "https://agri.mynavi.jp/prtimes/2025_01_28_298235/",
-    "https://agri.mynavi.jp/prtimes/2025_10_16_391921/"
+    "https://agri.mynavi.jp/prtimes/2025_10_16_391921/",
+    "https://kabuyoho-sls-disclose.ifis.co.jp/fd9/140120260119535563.pdf",
+    "https://agri.mynavi.jp/prtimes/2025_02_27_301549/",
+    "https://assets.minkabu.jp/news/article_media_content/urn:newsml:tdnet.info:20250514550725/140120250514550725.pdf",
+    "https://www.logi-today.com/tag/terra-drone",
+    "https://dronedj.com/guides/terra-drone/"
   ],
   "Terra Motors": [
     "https://prtimes.jp/main/html/rd/p/000000007.000136967.html",
@@ -140,7 +156,10 @@
     "https://bestcarweb.jp/?p=617750",
     "https://bestcarweb.jp/bc-newsrelese/451872",
     "https://bestcarweb.jp/?p=625707",
-    "https://autoc-one.jp/news/5019952/"
+    "https://autoc-one.jp/news/5019952/",
+    "https://autoc-one.jp/news/5022750/",
+    "https://autoc-one.jp/news/5022582/",
+    "https://www.zaikei.co.jp/releases/2074090/"
   ],
   "ispace": [
     "https://prtimes.jp/main/html/rd/p/000000146.000140640.html",
@@ -150,7 +169,12 @@
     "https://ispace-inc.com/news-en/?p=4401",
     "https://ispace-inc.com/news-en/?p=8776",
     "https://newswitch.jp/keyword/detail/28547",
-    "https://newswitch.jp/keyword/detail/6862"
+    "https://newswitch.jp/keyword/detail/6862",
+    "https://digitalpr.jp/r/105469",
+    "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261102/20261029558743.pdf",
+    "https://www.ispace-inc.com/?p=7825",
+    "https://www.chuo-u.ac.jp/english/news/2025/03/79198/",
+    "https://www.watch.impress.co.jp/docs/news/2123761.html"
   ],
   "Genda": [
     "https://genda.jp/2026/07/31/genda-opens-gigo-store-in-guam-making-the-gigo-brands-first-entry-into-the-u-s/",
@@ -165,7 +189,12 @@
     "https://www.inside-games.jp/release/prtimes/20260824/303093.html",
     "https://zaikei.co.jp/releases/3550623/",
     "https://genda.jp/?p=3545",
-    "https://zaikei.co.jp/releases/2586365/"
+    "https://zaikei.co.jp/releases/2586365/",
+    "https://resemom.jp/release/prtimes/20261125/233146.html",
+    "https://prtimes.jp/main/html/rd/p/000000230.000048400.html",
+    "https://prtimes.jp/main/html/rd/p/000000231.000048400.html",
+    "https://zaikei.co.jp/releases/3505382/",
+    "https://prtimes.jp/main/html/rd/p/000000222.000048400.html"
   ],
   "ミダスキャピタル": [
     "https://webtan.impress.co.jp/r/prtimes/items/000000009.000130018",
