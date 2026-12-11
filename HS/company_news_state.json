@@ -1,46 +1,50 @@
 {
   "Mujin": [
     "https://netshop.impress.co.jp/r/prtimes/items/000000024.000043510",
-    "https://netshop.impress.co.jp/r/prtimes/items/000000025.000043510",
     "https://netshop.impress.co.jp/r/prtimes/items/000000038.000043510",
-    "https://netshop.impress.co.jp/r/prtimes/items/000000034.000043510",
-    "https://netshop.impress.co.jp/r/prtimes/items/000000035.000043510"
+    "https://netshop.impress.co.jp/r/prtimes/items/000000035.000043510",
+    "https://monoist.itmedia.co.jp/mn/articles/2512/03/news059.html",
+    "https://voix.jp/biz/news/138419/"
   ],
   "ビットキー": [
-    "https://zaikei.co.jp/releases/3503403/",
-    "https://zaikei.co.jp/releases/3475633/",
     "https://zaikei.co.jp/releases/3473515/",
     "https://zaikei.co.jp/releases/3280380/",
-    "https://www.oricon.co.jp/pressrelease/2906307/"
+    "https://zaikei.co.jp/releases/2868759/",
+    "https://zaikei.co.jp/releases/2966954/",
+    "https://prtimes.jp/main/html/rd/p/000000203.000040203.html"
   ],
   "リージョナルフィッシュ": [
     "https://agri.mynavi.jp/prtimes/2026_03_04_468106/",
-    "https://voix.jp/biz/news/150470/"
+    "https://voix.jp/biz/news/150470/",
+    "https://voix.jp/edu/news/65792/"
   ],
   "トグルホールディングス": [
     "https://prtimes.jp/main/html/rd/p/000000094.000097866.html",
-    "https://prtimes.jp/main/html/rd/p/000000101.000097866.html",
-    "https://minkabu.jp/news/4648995",
-    "https://www.jpx.co.jp/listing/stocks/new/t13vrt000002621i-att/10toggleholdings-Outline.pdf",
-    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z4L4.pdf"
+    "https://www.jpx.co.jp/news/1031/20261029_01.html",
+    "https://sogyotecho.jp/news/20260430toggle/",
+    "https://webtan.impress.co.jp/r/prtimes/items/000000008.000147886",
+    "https://webtan.impress.co.jp/r/prtimes/items/000000597.000002984"
   ],
   "マネーフォワード": [
     "https://minkabu.jp/news/4418434",
     "https://minkabu.jp/news/4489572",
-    "https://support.me.moneyforward.com/hc/ja/articles/57504390625305-"
+    "https://support.me.moneyforward.com/hc/ja/articles/64195725928217--%E5%A4%89%E6%9B%B4-%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8-%E3%83%AA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A2%E3%83%AB%E3%81%AB%E4%BC%B4%E3%81%86%E4%B8%80%E9%83%A8%E6%9D%A1%E4%BB%B6%E5%A4%89%E6%9B%B4%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-2026%E5%B9%B412%E6%9C%881%E6%97%A5%E3%82%88%E3%82%8A",
+    "https://voix.jp/biz/?p=182420",
+    "https://resemom.jp/release/prtimes/20261208/237762.html"
   ],
   "カブアンドピース": [
     "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZASM.pdf",
     "https://prtimes.jp/main/html/rd/p/000000026.000152287.html",
     "https://prtimes.jp/main/html/rd/p/000000025.000152287.html",
     "https://k-tai.watch.impress.co.jp/docs/news/2057057.html",
-    "https://www.commercepick.com/?p=75521"
+    "https://voix.jp/money/insurance/18984/"
   ],
   "Unito": [
     "https://prtimes.jp/main/html/rd/p/000000191.000033908.html",
     "https://prtimes.jp/main/html/rd/p/000000197.000033908.html",
     "https://prtimes.jp/main/html/rd/p/000000203.000033908.html",
-    "https://prtimes.jp/main/html/rd/p/000000210.000033908.html"
+    "https://prtimes.jp/main/html/rd/p/000000210.000033908.html",
+    "https://prtimes.jp/main/html/rd/p/000000193.000033908.html"
   ],
   "カケハシ": [
     "https://www.oricon.co.jp/pressrelease/2970691/",
@@ -50,14 +54,15 @@
     "https://response.jp/release/prtimes/20261111/323520.html",
     "https://response.jp/release/prtimes/20261006/312751.html",
     "https://dime.jp/company_news/detail/?pr=2784400",
-    "https://dime.jp/company_news/detail/?pr=2663876"
+    "https://dime.jp/company_news/detail/?pr=2663876",
+    "https://www.oricon.co.jp/pressrelease/3020027/"
   ],
   "Terra Drone": [
     "https://www.suasnews.com/2026/11/terra-drone-completes-production-and-delivery-of-terra-b1-the-first-japan-made-ai-powered-autonomous-interceptor-drone-procured-by-atla/",
     "https://s.minkabu.jp/news/4672754",
     "https://prtimes.jp/main/html/rd/p/000000431.000020194.html",
-    "https://www2.jpx.co.jp/disc/278A0/140120260716595259.pdf",
-    "https://agri.mynavi.jp/prtimes/2025_10_16_391921/"
+    "https://prtimes.jp/main/html/rd/p/000000425.000020194.html",
+    "https://agri.mynavi.jp/prtimes/2025_11_07_405911/"
   ],
   "Terra Motors": [
     "https://autoc-one.jp/news/5022750/",
@@ -70,8 +75,8 @@
     "https://www.mhi.com/news/260729.html",
     "https://ispace-inc.com/wp-content/uploads/2026/07/20260708_Mobile_Cargo_System_EN-1.pdf",
     "https://ispace-inc.com/wp-content/uploads/2026/03/20260327-ULTRA.pdf",
-    "https://ispace-inc.com/wp-content/uploads/2026/03/20260330-Mission-Timeline.pdf",
-    "https://ispace-inc.com/wp-content/uploads/2025/12/20251223-JAXA-contract-EN.pdf"
+    "https://ispace-inc.com/wp-content/uploads/2025/12/20251223-JAXA-contract-EN.pdf",
+    "https://prtimes.jp/main/html/rd/p/000000146.000140640.html"
   ],
   "Genda": [
     "https://resemom.jp/release/prtimes/20261125/233146.html",
@@ -83,7 +88,8 @@
   "ミダスキャピタル": [
     "https://thebridge.jp/2026/02/asobidas-oshi-katsu-ax-midas-capital",
     "https://webtan.impress.co.jp/r/prtimes/items/000000047.000058337",
-    "https://webtan.impress.co.jp/r/prtimes/items/000000016.000130018"
+    "https://webtan.impress.co.jp/r/prtimes/items/000000016.000130018",
+    "https://webtan.impress.co.jp/r/prtimes/items/000000009.000130018"
   ],
   "五常アンドカンパニー": [
     "https://gojo.co/category/en-press-releases-2026",
