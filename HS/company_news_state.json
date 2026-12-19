@@ -4,14 +4,22 @@
     "https://monoist.itmedia.co.jp/mn/articles/2512/03/news059.html",
     "https://voix.jp/money/factoring-funding/23563/",
     "https://netshop.impress.co.jp/index%2ephp/r/prtimes/items/000000024.000043510",
-    "https://netshop.impress.co.jp/index%2ephp/r/prtimes/items/000000025.000043510"
+    "https://netshop.impress.co.jp/index%2ephp/r/prtimes/items/000000025.000043510",
+    "https://voix.jp/credit-cards/mujin-nvidia-cosmos-coalition/",
+    "https://www.businesswire.com/news/home/20260407710871/en"
   ],
   "ビットキー": [
     "https://www.techno-edge.net/release/prtimes2/20261001/24795.html",
     "https://zaikei.co.jp/releases/3473515/",
     "https://zaikei.co.jp/releases/3023877/",
     "https://zaikei.co.jp/releases/3277653/",
-    "https://zaikei.co.jp/releases/3031973/"
+    "https://zaikei.co.jp/releases/3031973/",
+    "https://www.techno-edge.net/release/prtimes2/20260929/24727.html",
+    "https://prtimes.jp/main/html/rd/p/000000203.000040203.html",
+    "https://prtimes.jp/main/html/rd/p/000000204.000040203.html",
+    "https://prtimes.jp/main/html/rd/p/000000207.000040203.html",
+    "https://zaikei.co.jp/releases/3280380/",
+    "https://www.oricon.co.jp/pressrelease/2906307/"
   ],
   "リージョナルフィッシュ": [
     "https://voix.jp/biz/news/150470/",
@@ -22,20 +30,28 @@
     "https://prtimes.jp/main/html/rd/p/000000101.000097866.html",
     "https://prtimes.jp/main/html/rd/p/000000094.000097866.html",
     "https://prtimes.jp/main/html/rd/p/000000095.000097866.html",
-    "https://voix.jp/?p=75794"
+    "https://voix.jp/?p=75794",
+    "https://sogyotecho.jp/news/20260430toggle/",
+    "https://aismiley.co.jp/ai_news/toggle-holdings-ipo-approval/"
   ],
   "マネーフォワード": [
     "https://resemom.jp/release/prtimes/20261208/237762.html",
     "https://minkabu.jp/news/4489572",
     "https://admina.moneyforward.com/jp/news/itreview2026winter",
     "https://voix.jp/?p=148688",
-    "https://prtimes.jp/main/html/rd/p/000001644.000008962.html"
+    "https://prtimes.jp/main/html/rd/p/000001644.000008962.html",
+    "https://voix.jp/biz/?p=182420",
+    "https://biz.moneyforward.com/support/news/20261211.html"
   ],
   "カブアンドピース": [
     "https://prtimes.jp/main/html/rd/p/000000026.000152287.html",
     "https://voix.jp/money/insurance/18984/",
     "https://www.bcnretail.com/market/detail/20250320_501751.html",
-    "https://www.watch.impress.co.jp/img/ipw/docs/2055/249/html/kb1_o.jpg.html"
+    "https://www.watch.impress.co.jp/img/ipw/docs/2055/249/html/kb1_o.jpg.html",
+    "https://voix.jp/money/stock-trading/32664/",
+    "https://voix.jp/life/?p=80784",
+    "https://voix.jp/credit-cards/kabu-and-kabu-activity-launch/",
+    "https://voix.jp/money/stock-trading/21352/"
   ],
   "Unito": [
     "https://prtimes.jp/main/html/rd/p/000000198.000033908.html",
@@ -46,7 +62,8 @@
   "カケハシ": [
     "https://prtimes.jp/main/html/rd/p/000000135.000033983.html",
     "https://koubo.jp/press-release/prtimes/c33983_r140",
-    "https://prtimes.jp/main/html/rd/p/000000137.000033983.html"
+    "https://prtimes.jp/main/html/rd/p/000000137.000033983.html",
+    "https://voix.jp/biz/news/169434/"
   ],
   "Terra Charge": [
     "https://response.jp/release/prtimes/20261006/312751.html",
@@ -59,28 +76,34 @@
     "https://terra-drone.net/global/2026/03/23/terra-drone-announces-strategic-entry-into-the-defense-equipment-market-as-drones-emerge-as-game-changers-in-modern-defense/",
     "https://prtimes.jp/main/html/rd/p/000000431.000020194.html",
     "https://innovatopia.jp/drones/drones-news/77846/",
-    "https://www.prnewswire.com/apac/news-releases/terra-drone-launches-japan-made-indoor-inspection-drone-terra-xross-1-302364304.html"
+    "https://www.prnewswire.com/apac/news-releases/terra-drone-launches-japan-made-indoor-inspection-drone-terra-xross-1-302364304.html",
+    "https://prtimes.jp/main/html/rd/p/000000433.000020194.html",
+    "https://minkabu.jp/news/4629542"
   ],
   "Terra Motors": [
     "https://autoc-one.jp/news/5019952/",
     "https://autoc-one.jp/news/5014019/",
     "https://autoc-one.jp/news/5022750/",
     "https://autoc-one.jp/news/5022582/",
-    "https://autoc-one.jp/news/5014920/"
+    "https://autoc-one.jp/news/5014920/",
+    "https://prtimes.jp/main/html/rd/p/000000006.000136967.html"
   ],
   "ispace": [
     "https://prtimes.jp/main/html/rd/p/000000146.000140640.html",
     "https://www.mhi.com/news/260729.html",
     "https://digitalpr.jp/r/105469",
     "https://ispace-inc.com/news/",
-    "https://www.ispace-inc.com/news-en"
+    "https://www.ispace-inc.com/news-en",
+    "https://digitalpr.jp/r/150771",
+    "https://monoist.itmedia.co.jp/mn/articles/2612/16/news056.html"
   ],
   "Genda": [
     "https://genda.jp/2026/02/26/genda-americas-launches-to-oversee-north-american-operations-leveraging-approximately-12000-mini-locations-to-bring-japanese-ip-to-the-world/",
     "https://genda.jp/2026/02/03/asobidas-an-oshi-katsu-ax-company-invested-by-genda-has-officially-launched-providing-comprehensive-support-for-fan-based-businesses-across-all-sectors-includin/",
     "https://gamebiz.jp/news/420182",
     "https://prtimes.jp/main/html/rd/p/000000222.000048400.html",
-    "https://prtimes.jp/main/html/rd/p/000000230.000048400.html"
+    "https://prtimes.jp/main/html/rd/p/000000230.000048400.html",
+    "https://resemom.jp/release/prtimes/20261125/233146.html"
   ],
   "ミダスキャピタル": [
     "https://voix.jp/money/?p=25653",
